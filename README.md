@@ -26,3 +26,4 @@ Estimates use standard nominal-mix maths. Confirm quantities with your mason or 
 
 ## Licence
 MIT — see LICENSE.
+Built as part of a daily one-app-a-day series.

@@ -1,0 +1,7 @@
+MixKit — file manifest
+index.html          the app (single file)
+mixkit-hero.webp    hero photo (AI-generated)
+mixkit-flatlay.webp flat-lay photo (AI-generated)
+qa-test.js          jsdom QA suite (34 assertions)
+README.md           project readme
+CONCRETE.md / BRICK.md / PLASTER.md / TILES.md / CURING.md / PRICES.md  method notes
